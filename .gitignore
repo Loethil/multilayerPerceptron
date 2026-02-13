@@ -1,0 +1,7 @@
+src/saved_model/best_model.npz
+src/train_hist/last_train_hist.csv
+log.csv
+src/perfect_param.py
+src/evaluation.py
+__pycache__/
+.vscode/
